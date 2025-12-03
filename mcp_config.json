@@ -1,0 +1,25 @@
+{
+  "mcp": {
+    "inputs": [
+      {
+        "type": "promptString",
+        "id": "db_path",
+        "description": "SQLite Database Path",
+        "default": "${workspaceFolder}/data.db"
+      }
+    ],
+    "servers": {
+      "sqlite": {
+        "command": "uvx",
+        "args": [
+          "mcp-server-sqlite",
+          "--db-path",
+          "${input:db_path}"
+        ]
+      },
+      "pipedream": {
+        "url": "https://mcp.pipedream.net/v2"
+      }
+    }
+  }
+}

@@ -1,0 +1,142 @@
+Year,Brand,Model,Units_Sold_US,Launch_Year,Key_Features,Base_Price_USD,MPG_City_Hwy,Safety_Rating_NHTSA,Company_Characteristics,Competitive_Advantages,Historical_Note,Global_Sales_Brand_Total
+,,Ford,,,,"American automotive icon founded 1903, headquartered in Dearborn MI, focuses on trucks/SUVs, strong NA market presence, pushing EVs and hybrids via Ford Model e division",,"Dominant in North American pickups (F-Series #1 for 47+ years), efficient manufacturing, commercial vehicle leadership (Ford Pro), sustainability initiatives, brand loyalty in work/trade sectors",,
+,,Toyota,,,,"Japanese multinational founded 1937, global leader in reliability, hybrid pioneer (Prius), efficient production via Toyota Production System (TPS), strong in Asia/NA, diversified into financial services",,"Cost leadership through TPS lean manufacturing, hybrid/EV innovation (20M+ hybrids sold), high resale value, global supply chain resilience, customer loyalty from durability",,
+,,Volkswagen,,,,"German conglomerate founded 1937, 12-brand portfolio (VW, Audi, Porsche etc.), EV focus with ID. series, modular MQB platform reduces costs, strong in Europe/China, software via Cariad",,"Diversified brand ecosystem, scale in EVs (world's #2 EV seller 2024), platform sharing for cost savings, geographic diversification (no market >20% revenue), integrated digital cockpit tech",,
+2008,Ford,F-Series,515000,1948,"Pick-up full-size, V8 engines up to 360 HP, towing >10,000 lbs, workhorse for commercial use",45000,15/21,5-star,"Low point: 2008 financial crisis impacted sales; total Ford US ~2.0M units down from 2.4M in 2007",5400000
+2008,Ford,Escape,141000,2001,"Compact SUV, V6 option 200 HP, AWD available, family hauler",25000,20/28,4-star,,5400000
+2008,Ford,Fusion,111000,2006,"Mid-size sedan, V6 221 HP, hybrid intro in 2010",22000,22/31,5-star,,5400000
+2008,Ford,Focus,108000,2000,"Compact sedan/hatch, efficient 2.0L 140 HP",18000,26/36,4-star,,5400000
+2008,Ford,Explorer,78000,1991,"Mid-size SUV, V8 300 HP, towing 7,000 lbs",30000,14/20,4-star,,5400000
+2009,Ford,F-Series,420000,1948,"Same as 2008; sales dip due to recession",45000,15/21,5-star,"Lowest recent: 2009 total Ford US ~1.9M, avoided bailout via Mulally's One Ford plan",4950000
+2009,Ford,Focus,260000,2000,"Same as 2008; strong small car demand in downturn",18000,26/36,4-star,,4950000
+2009,Ford,Fusion,170000,2006,"Same as 2008",22000,22/31,5-star,,4950000
+2009,Ford,Escape,145000,2001,"Same as 2008",25000,20/28,4-star,,4950000
+2009,Ford,Explorer,62000,1991,"Same as 2008",30000,14/20,4-star,,4950000
+2010,Ford,F-Series,528000,1948,"Refreshed styling, EcoBoost intro",45000,17/23,5-star,"Recovery starts: 2010 total ~1.9M, Mulally turnaround focuses on core products",5340000
+2010,Ford,Fusion,219000,2006,"Hybrid available, strong sales",22000,22/31,5-star,,5340000
+2010,Ford,Escape,159000,2001,"Same as 2009",25000,20/28,4-star,,5340000
+2010,Ford,Focus,189000,2000,"Same as 2009",18000,26/36,4-star,,5340000
+2010,Ford,Explorer,57000,1991,"Transition to unibody",30000,17/23,5-star,,5340000
+2015,Ford,F-Series,780000,1948,"Aluminum body, turbo engines up to 365 HP",38000,17/23,5-star,,6610000
+2015,Ford,F-150,780000,1948,"Same as above",38000,17/23,5-star,,6610000
+2015,Ford,Explorer,179000,1991,"3-row SUV, turbo 2.3L 280 HP",34000,17/24,5-star,,6610000
+2015,Ford,Escape,167000,2001,"Compact SUV, 1.6L turbo 178 HP",24000,22/31,4-star,,6610000
+2015,Ford,Fusion,172000,2006,"Sedan, 2.0L turbo 240 HP",23000,22/34,5-star,,6610000
+2016,Ford,F-Series,763000,1948,"Same as 2015",38000,17/23,5-star,,6650000
+2016,Ford,Explorer,179000,1991,"Same as 2015",34000,17/24,5-star,,6650000
+2016,Ford,Escape,172000,2001,"Same as 2015",24000,22/31,4-star,,6650000
+2016,Ford,Fusion,155000,2006,"Same as 2015",23000,22/34,5-star,,6650000
+2017,Ford,F-Series,896000,1948,"Record sales",40000,18/24,5-star,"Peak recovery: 2017 total ~2.4M",6380000
+2017,Ford,Explorer,178000,1991,"Same",34000,17/24,5-star,,6380000
+2017,Ford,Escape,167000,2001,"Same",24000,22/31,4-star,,6380000
+2017,Ford,Fusion,143000,2006,"Same",23000,22/34,5-star,,6380000
+2018,Ford,F-Series,909000,1948,"All-time high",40000,18/24,5-star,,6320000
+2018,Ford,Explorer,179000,1991,"Same",35000,17/24,5-star,,6320000
+2018,Ford,Escape,157000,2001,"Same",25000,22/31,4-star,,6320000
+2018,Ford,Fusion,134000,2006,"Same",23000,22/34,5-star,,6320000
+2019,Ford,F-Series,896000,1948,"Same",40000,18/24,5-star,,4420000
+2019,Ford,Explorer,191000,1991,"Same",35000,17/24,5-star,,4420000
+2019,Ford,Escape,144000,2001,"Same",25000,22/31,4-star,,4420000
+2019,Ford,Edge,118000,2007,"Mid-size SUV, 2.0L turbo 250 HP",32000,21/28,5-star,,4420000
+2020,Ford,F-Series,787422,1948,"Pick-up full-size, V6/V8 turbo (up to 450 HP), towing >6,000 kg, PowerBoost hybrid available. Reliable for work and off-road",37065,17/23,5-star,,4180000
+2020,Ford,Explorer,227000,1991,"Mid-size SUV 3-row, 3.0L V6 (365 HP), AWD, 7-passenger, Apple CarPlay",34000,17/24,5-star,,4180000
+2020,Ford,Escape,273000,2001,"Compact SUV, hybrid (up to 40 mpg), 1.5L turbo, safety with brake assist",28000,27/33,5-star,,4180000
+2021,Ford,F-Series,726004,1948,"Same as 2020; refresh with EV F-150 Lightning (2022)",37065,17/23,5-star,,4280000
+2021,Ford,Explorer,214000,1991,"Same as 2020; driven by family SUV demand",34000,17/24,5-star,,4280000
+2021,Ford,Escape,267000,2001,"Same as 2020",28000,27/33,5-star,,4280000
+2022,Ford,F-Series,653957,1948,"Same as 2021; 41-year record as #1 in US",37065,17/23,5-star,,4240000
+2022,Ford,Explorer,179000,1991,"Same as 2021",34000,17/24,5-star,,4240000
+2022,Ford,Maverick,67000,2022,"Compact hybrid pick-up (42 mpg city), 2.5L, affordable <25,000 USD",23000,42/33,5-star,,4240000
+2023,Ford,F-Series,750789,1948,"Same as 2022; +7.1% total Ford sales",37065,17/23,5-star,,4410000
+2023,Ford,Explorer,178000,1991,"Same as 2022",34000,17/24,5-star,,4410000
+2023,Ford,Escape,140968,2001,"Same as 2022",28000,27/33,5-star,,4410000
+2023,Ford,Maverick,110034,2022,"Same as 2022",23000,42/33,5-star,,4410000
+2024,Ford,F-Series,732139,1948,"Same as 2023; +3% total Ford sales",37065,17/23,5-star,,4470000
+2024,Ford,Explorer,213000,1991,"Same as 2023",34000,17/24,5-star,,4470000
+2024,Ford,Escape,150000,2001,"Same as 2023",28000,27/33,5-star,,4470000
+2024,Ford,Maverick,150000,2022,"Same as 2023",23000,42/33,5-star,,4470000
+2015,Toyota,Camry,429000,1982,"Mid-size sedan, hybrid (52 mpg), 2.5L (203 HP), Toyota Safety Sense",24000,28/39,5-star,,10080000
+2015,Toyota,Corolla,362000,1966,"Compact sedan, hybrid (53 mpg), 1.8L (139 HP), low maintenance",19000,30/42,5-star,,10080000
+2015,Toyota,RAV4,321000,1994,"Compact SUV, hybrid (41 mpg), 2.5L (203 HP), AWD, 69 cu ft cargo",26000,23/30,5-star,,10080000
+2015,Toyota,Tacoma,179000,1995,"Mid-size pick-up, off-road TRD, 3.5L V6 (278 HP), towing 6,800 lbs",25000,19/24,4-star,,10080000
+2015,Toyota,Highlander,128000,2001,"Mid-size SUV 3-row, hybrid (36 mpg), 3.5L V6 (295 HP)",32000,18/24,5-star,,10080000
+2016,Toyota,Camry,388000,1982,"Same as 2015",24000,28/39,5-star,,10210000
+2016,Toyota,RAV4,352000,1994,"Same as 2015",26000,23/30,5-star,,10210000
+2016,Toyota,Corolla,344000,1966,"Same as 2015",19000,30/42,5-star,,10210000
+2016,Toyota,Tacoma,191000,1995,"Same as 2015",25000,19/24,4-star,,10210000
+2016,Toyota,Highlander,120000,2001,"Same as 2015",32000,18/24,5-star,,10210000
+2017,Toyota,RAV4,407000,1994,"Same as 2015",26000,23/30,5-star,,10350000
+2017,Toyota,Camry,387000,1982,"Same as 2015",24000,28/39,5-star,,10350000
+2017,Toyota,Corolla,329000,1966,"Same as 2015",19000,30/42,5-star,,10350000
+2017,Toyota,Tacoma,198000,1995,"Same as 2015",25000,19/24,4-star,,10350000
+2017,Toyota,Highlander,128000,2001,"Same as 2015",32000,18/24,5-star,,10350000
+2018,Toyota,Camry,343000,1982,"Redesigned, TNGA platform",24000,28/39,5-star,,10590000
+2018,Toyota,Corolla,303000,1966,"Same",19000,30/42,5-star,,10590000
+2018,Toyota,RAV4,428000,1994,"Same",26000,23/30,5-star,,10590000
+2018,Toyota,Tacoma,245000,1995,"Same",25000,19/24,4-star,,10590000
+2018,Toyota,Highlander,111000,2001,"Same",32000,18/24,5-star,,10590000
+2019,Toyota,RAV4,448000,1994,"Redesigned TNGA, hybrid avail",28000,27/35,5-star,,10740000
+2019,Toyota,Camry,336000,1982,"Same as 2018",24000,28/39,5-star,,10740000
+2019,Toyota,Corolla,267000,1966,"Hatchback added",19000,30/42,5-star,,10740000
+2019,Toyota,Tacoma,248000,1995,"Same",25000,19/24,4-star,,10740000
+2019,Toyota,Highlander,135000,2001,"Same",32000,18/24,5-star,,10740000
+2020,Toyota,RAV4,430387,1994,"Compact SUV, hybrid (41 mpg), 2.5L (203 HP), standard AWD, 69 cu ft cargo space",28675,27/35,5-star,,9990000
+2020,Toyota,Camry,294348,1982,"Mid-size sedan, hybrid (52 mpg), 2.5L (203 HP), Toyota Safety Sense",24500,28/39,5-star,,9990000
+2020,Toyota,Tacoma,238806,1995,"Mid-size pick-up, off-road (TRD), 3.5L V6 (278 HP), towing 6,800 lbs",26000,19/24,4-star,,9990000
+2020,Toyota,Corolla,237178,1966,"Compact sedan, hybrid (53 mpg), 1.8L (139 HP), low maintenance cost",20000,30/42,5-star,,9990000
+2020,Toyota,Highlander,213164,2001,"Mid-size SUV 3-row, hybrid (36 mpg), 3.5L V6 (295 HP)",35000,20/27,5-star,,9990000
+2021,Toyota,RAV4,407739,1994,"Same as 2020",28675,27/35,5-star,,10500000
+2021,Toyota,Camry,288019,1982,"Same as 2020",24500,28/39,5-star,,10500000
+2021,Toyota,Highlander,271364,2001,"Same as 2020",35000,20/27,5-star,,10500000
+2021,Toyota,Tacoma,252520,1995,"Same as 2020",26000,19/24,4-star,,10500000
+2021,Toyota,Corolla,237080,1966,"Same as 2020",20000,30/42,5-star,,10500000
+2022,Toyota,RAV4,366741,1994,"Same as 2020",28675,27/35,5-star,,10490000
+2022,Toyota,Camry,295201,1982,"Same as 2020",24500,28/39,5-star,,10490000
+2022,Toyota,Highlander,222805,2001,"Same as 2020",35000,20/27,5-star,,10490000
+2022,Toyota,Corolla,222216,1966,"Same as 2020",20000,30/42,5-star,,10490000
+2022,Toyota,Tacoma,215853,1995,"Same as 2020",26000,19/24,4-star,,10490000
+2023,Toyota,RAV4,434943,1994,"Same as 2020",28675,27/35,5-star,,11230000
+2023,Toyota,Camry,291172,1982,"Same as 2020",24500,28/39,5-star,,11230000
+2023,Toyota,Tacoma,235578,1995,"Same as 2020",26000,19/24,4-star,,11230000
+2023,Toyota,Corolla,231741,1966,"Same as 2020",20000,30/42,5-star,,11230000
+2023,Toyota,Highlander,244799,2001,"Same as 2020",35000,20/27,5-star,,11230000
+2024,Toyota,RAV4,459674,1994,"Same as 2020; #3 globally with >1M units (global RAV4: ~1.18M)",28675,27/35,5-star,,11000000
+2024,Toyota,Camry,299415,1982,"Same as 2020",24500,28/39,5-star,,11000000
+2024,Toyota,Highlander,264128,2001,"Same as 2020",35000,20/27,5-star,,11000000
+2024,Toyota,Corolla,237929,1966,"Same as 2020",20000,30/42,5-star,,11000000
+2024,Toyota,Tacoma,235010,1995,"Same as 2020",26000,19/24,4-star,,11000000
+2015,Volkswagen,Jetta,118000,2019,"Compact sedan, 1.4L turbo (158 HP), 34 mpg, 8-inch touchscreen",20000,28/39,5-star,,10480000
+2015,Volkswagen,Passat,67000,2012,"Mid-size sedan, 1.8L turbo 170 HP",25000,25/38,5-star,,10480000
+2015,Volkswagen,Tiguan,33000,2007,"Compact SUV, 2.0L turbo (200 HP), AWD",28000,20/27,4-star,,10480000
+2015,Volkswagen,Beetle,21000,2012,"Hatchback, 1.8L turbo 170 HP",20000,26/34,4-star,,10480000
+2016,Volkswagen,Jetta,109000,2019,"Same as 2015",20000,28/39,5-star,"Dieselgate impact: 2016 total VW US ~323k, down from 354k",10380000
+2016,Volkswagen,Passat,73000,2012,"Same as 2015",25000,25/38,5-star,,10380000
+2016,Volkswagen,Golf,28000,2015,"Hatch, 1.8L turbo 170 HP",22000,25/36,5-star,,10380000
+2017,Volkswagen,Jetta,88000,2019,"Same",20000,28/39,5-star,,10780000
+2017,Volkswagen,Tiguan,50000,2007,"Redesigned longer wheelbase",30000,21/27,5-star,,10780000
+2017,Volkswagen,Passat,55000,2012,"Same",25000,25/38,5-star,,10780000
+2018,Volkswagen,Tiguan,78000,2007,"Same as 2017",30000,21/27,5-star,,10830000
+2018,Volkswagen,Jetta,81000,2019,"Redesigned",20000,30/40,5-star,,10830000
+2018,Volkswagen,Atlas,43000,2018,"Mid-size SUV 3-row, 3.6L V6 (276 HP), towing 5,000 lbs",37000,17/23,5-star,,10830000
+2019,Volkswagen,Jetta,79000,2019,"Same as 2018",20000,30/40,5-star,,10970000
+2019,Volkswagen,Tiguan,91000,2007,"Same (global Tiguan ~910k)",30000,21/27,5-star,,10970000
+2019,Volkswagen,Atlas,67000,2018,"Same",37000,17/23,5-star,,10970000
+2020,Volkswagen,Tiguan,91000,2007,"Compact SUV, 2.0L turbo (184 HP), 73 cu ft cargo, 4Motion AWD",29000,22/29,5-star,,9310000
+2020,Volkswagen,Atlas,67000,2018,"Mid-size SUV 3-row, 3.6L V6 (276 HP), towing 5,000 lbs",37000,17/23,5-star,,9310000
+2020,Volkswagen,Jetta,70000,2019,"Compact sedan, 1.4L turbo (158 HP), 34 mpg, 8-inch touchscreen",20000,30/40,5-star,,9310000
+2021,Volkswagen,Tiguan,109743,2007,"Same as 2020",29000,22/29,5-star,,8460000
+2021,Volkswagen,Atlas,115000,2018,"Same as 2020",37000,17/23,5-star,,8460000
+2021,Volkswagen,Jetta,69000,2019,"Same as 2020",20000,30/40,5-star,,8460000
+2021,Volkswagen,Taos,35000,2020,"Subcompact SUV, 1.5L turbo (158 HP), 5-passenger, price ~24,000 USD",24000,28/36,5-star,,8460000
+2022,Volkswagen,Tiguan,71085,2007,"Same as 2020",29000,22/29,5-star,,8300000
+2022,Volkswagen,Taos,50371,2020,"Same as 2021",24000,28/36,5-star,,8300000
+2022,Volkswagen,Atlas,43900,2018,"Same as 2020",37000,17/23,5-star,,8300000
+2022,Volkswagen,Jetta,34032,2019,"Same as 2020",20000,30/40,5-star,,8300000
+2023,Volkswagen,Tiguan,85000,2007,"Same as 2020; ~50% of total VW sales (329,029)",29000,22/29,5-star,,9240000
+2023,Volkswagen,Jetta,80000,2019,"Same as 2020",20000,30/40,5-star,,9240000
+2023,Volkswagen,Atlas,70000,2018,"Same as 2020",37000,17/23,5-star,,9240000
+2023,Volkswagen,Taos,50000,2020,"Same as 2021",24000,28/36,5-star,,9240000
+2024,Volkswagen,Tiguan,94372,2007,"Same as 2020; +15% total VW sales (global Tiguan ~800k est.)",29000,22/29,5-star,,9030000
+2024,Volkswagen,Atlas,75516,2018,"Same as 2020",37000,17/23,5-star,,9030000
+2024,Volkswagen,Taos,63882,2020,"Same as 2021",24000,28/36,5-star,,9030000
+2024,Volkswagen,Jetta,60000,2019,"Same as 2020",20000,30/40,5-star,,9030000
