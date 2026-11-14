@@ -1,5 +1,7 @@
 # Car Specs Intelligence - Análisis de Automóviles 2025
 
+> Proyecto desarrollado para el **Concurso de Innovación FORD**. Asistente conversacional con IA local (Ollama) que convierte preguntas en consultas SQL y gráficas interactivas. **Stack:** Python · Streamlit · SQLite · Plotly · Ollama · Folium.
+
 Esta aplicación es un asistente inteligente que permite explorar y analizar especificaciones técnicas de **1,218 modelos** de automóviles de **37 marcas** diferentes (datos 2025), usando IA local con Ollama.
 
 ## Características Principales
@@ -137,7 +139,7 @@ ollama pull gemma3:12b
 ## 📁 Estructura de Archivos
 
 ```
-Predicciones/
+Concurso-Ford/
 ├── app.py                    # Aplicación principal Streamlit
 ├── data.db                   # Base de datos SQLite con 1,218 modelos
 ├── update_database.py        # Script para actualizar la base de datos
@@ -283,5 +285,4 @@ Creado como demostración de capacidades de IA local + análisis de datos.
 ---
 
 **Versión**: 2.0 (Base de datos actualizada 2025)  
-**Última actualización**: Octubre 2024  
 **Modelos soportados**: Todos los modelos compatibles con Ollama
